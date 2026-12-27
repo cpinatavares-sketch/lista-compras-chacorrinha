@@ -1,0 +1,19 @@
+COMO OBTER A APK DA LISTA DE COMPRAS DA CHACORRINHA
+
+O projeto já inclui uma tarefa automática que compila a aplicação nos servidores do GitHub. Não é necessário instalar Android Studio nem Android SDK no computador.
+
+PASSOS (uma única configuração):
+1. No computador, abrir https://github.com e iniciar sessão ou criar uma conta gratuita.
+2. Criar um repositório novo (New repository), com o nome ChacorrinhaAndroid. Pode ficar privado.
+3. Dentro do repositório, escolher Add file > Upload files.
+4. Abrir a pasta ChacorrinhaAndroid deste ZIP e carregar TODOS os ficheiros e pastas que estão dentro dela (incluindo a pasta oculta .github). Não carregar apenas o ZIP.
+5. Confirmar em Commit changes.
+6. Abrir o separador Actions do repositório. A tarefa “Compilar APK - Chacorrinha” deverá iniciar automaticamente. Se não iniciar, abrir essa tarefa e carregar em Run workflow.
+7. Quando terminar com um visto verde, abrir a execução mais recente, descer até Artifacts e descarregar “Lista-de-Compras-da-Chacorrinha-APK”.
+8. Extrair o ZIP descarregado. Dentro estará app-debug.apk. Enviar esse ficheiro para o telemóvel Android e instalá-lo.
+
+NOTAS IMPORTANTES:
+- A APK gerada é uma versão de teste assinada para instalação (debug), adequada para instalar diretamente no telemóvel.
+- O identificador Android desta versão é pt.chacorrinha.compras.upgrade. É uma aplicação nova; não recupera automaticamente os dados da aplicação antiga.
+- Não partilhes publicamente o repositório se não quiseres divulgar o código-fonte.
+- A tarefa só consegue gerar a APK depois de os ficheiros serem carregados para o GitHub e a compilação terminar com sucesso.

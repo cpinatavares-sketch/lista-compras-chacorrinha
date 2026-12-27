@@ -1,0 +1,18 @@
+LISTA DE COMPRAS DA CHACORRINHA — PROJETO ANDROID 2.0
+
+Este projeto gera uma nova aplicação Android independente da APK anterior.
+Identificador: pt.chacorrinha.compras.upgrade
+Nome apresentado: Lista de Compras da Chacorrinha
+
+Inclui:
+- Interface cor-de-rosa da lista de compras
+- Guardar os dados localmente no armazenamento do WebView
+- Adicionar/remover produtos e quantidades
+- Marcar produtos como comprados e filtrar a lista
+- Partilha através do menu nativo Android (inclui WhatsApp, se instalado)
+- Ditado por voz com preferência de idioma pt-PT (pede autorização do microfone)
+
+COMPILAÇÃO AUTOMÁTICA:
+Consultar o ficheiro COMO-OBTER-A-APK-GITHUB.txt. O projeto inclui um workflow em .github/workflows/compilar-apk.yml que compila a APK nos servidores do GitHub. Não é necessário instalar Android Studio no computador.
+
+NOTA: Este ZIP contém o projeto-fonte e a configuração de compilação automática. Não contém ainda uma APK compilada. A APK só fica disponível depois de carregar o projeto para o GitHub e a tarefa terminar com sucesso.
